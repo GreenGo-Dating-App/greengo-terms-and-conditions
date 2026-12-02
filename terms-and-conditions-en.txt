@@ -1,13 +1,9 @@
 GREENGO TERMS AND CONDITIONS
 
-Version: 5.3.4
-Effective date: 22 October 2026 for accounts created on or after
-  16 October 2026; 16 November 2026 for accounts created before
-  16 October 2026
-Announced: 22 October 2026
-Previous version: 5.3.3 (21 October 2026) for accounts created on or after
-  16 October 2026; 5.2.1 (16 October 2026), which continues to apply to
-  accounts created before 16 October 2026 until 15 November 2026
+Version: 5.3.5
+Effective date: 1 December 2026 (all accounts)
+Announced: 1 December 2026
+Previous version: 5.3.4 (22 October 2026)
 
 ================================================================================
 1. ABOUT THESE TERMS
@@ -1121,16 +1117,69 @@ through a Business account) in line with these Terms and the EULA.
 - use our name and logo without permission;
 - remove copyright notices.
 
-21.4 Infringing content
-- If you believe Content on GreenGo infringes your copyright or other rights,
-  report it as described in section 18.1.
-- US notices under the Digital Millennium Copyright Act (DMCA) can be sent to
-  our copyright agent at copyright@greengochat.com. A notice must include
-  your signature, the work you claim is infringed, where the infringing
-  Content is on GreenGo, your contact details, a statement of good-faith
-  belief and a statement, under penalty of perjury, that the notice is
-  accurate and that you are authorised to act.
-- If you are a repeat infringer, we close your account.
+21.4 Copyright complaints (DMCA notice and takedown)
+a) Reporting. If you believe Content on GreenGo infringes your copyright or
+   other rights, you can report it as described in section 18.1. You do not need
+   a GreenGo account.
+b) Designated agent. Our agent for notices under the US Digital Millennium
+   Copyright Act (DMCA, 17 U.S.C. § 512) is:
+     Copyright Agent - Universo Kardasha Ltda. (GreenGo)
+     Av. Dona Helena Pereira de Moraes, 290, Sao Paulo - SP, 05707-400, Brazil
+     Email: copyright@greengochat.com
+     Phone: +55 11 911142911
+   Send only copyright notices and counter-notices to this agent. Other requests
+   may not receive an answer.
+c) What a notice must contain. Send it in writing (email is fine) with:
+   1. your physical or electronic signature;
+   2. the copyrighted work you claim is infringed (for several works, a
+      representative list);
+   3. the Content you claim is infringing and where it is on GreenGo, with
+      enough detail for us to find it (for example a link, the profile name or a
+      screenshot);
+   4. your name, postal address, telephone number and email address;
+   5. a statement that you believe in good faith that the use is not authorised
+      by the copyright owner, its agent or the law;
+   6. a statement that the information in the notice is accurate and, under
+      penalty of perjury, that you are the copyright owner or are authorised to
+      act on the owner's behalf.
+   If a notice misses some of these elements, we may ask you to complete it
+   before we act.
+d) What we do. When we receive a valid notice, we promptly remove the Content or
+   disable access to it, tell the user who posted it, send them a copy of the
+   notice (we may hide your postal address and telephone number) and a statement
+   of reasons (section 18.3).
+e) Counter-notice. If your Content was removed and you believe this happened by
+   mistake or misidentification, you can send a counter-notice to the same agent
+   with:
+   1. your physical or electronic signature;
+   2. the Content that was removed and where it was before it was removed;
+   3. a statement, under penalty of perjury, that you believe in good faith that
+      the Content was removed by mistake or misidentification;
+   4. your name, address and telephone number, and a statement that you consent
+      to the jurisdiction of the US Federal District Court for the judicial
+      district of your address or, if your address is outside the United States,
+      of any judicial district in which GreenGo may be found, and that you will
+      accept service of process from the person who sent the notice or their
+      agent.
+   We send a copy of the counter-notice to the person who sent the notice.
+   Unless that person tells us, within 10 business days, that they have filed a
+   court action to stop the infringement, we restore the Content between 10 and
+   14 business days after we receive the counter-notice. You can also appeal
+   under section 18.4.
+f) False claims. Under US law (17 U.S.C. § 512(f)), anyone who knowingly makes a
+   false claim that Content is infringing, or that it was removed by mistake,
+   may have to pay damages, including costs and lawyers' fees.
+g) Repeat infringers. We close the account of anyone who repeatedly infringes
+   copyright: an account that receives 3 valid copyright notices within 12
+   months, not successfully contested by counter-notice, is closed. In serious
+   cases we can act at once.
+h) Other countries. This procedure does not limit your rights under other laws.
+   Notices under Brazilian law or the EU Digital Services Act can also be sent
+   as described in section 18.1 or to copyright@greengochat.com.
+i) Our own content. If you believe content published by GreenGo itself (for
+   example images of places in the app or on greengochat.com) infringes your
+   rights, write to the same address. We review it and remove it if we do not
+   have the right to use it.
 
 ================================================================================
 22. OTHER SERVICES AND LINKS
@@ -1288,6 +1337,14 @@ Copyright (DMCA): copyright@greengochat.com
 ================================================================================
 VERSION HISTORY
 ================================================================================
+
+5.3.5 - effective 1 December 2026 (announced 1 December 2026)
+- Section 21.4: full copyright (DMCA) notice-and-takedown policy: designated
+  agent with postal address, what a notice and a counter-notice must contain,
+  what we do, restoring Content after a counter-notice, false claims, repeat
+  infringers (3 valid notices in 12 months), notices under other laws and
+  complaints about GreenGo's own content. Clarification only: no new obligation
+  for users who post their own Content.
 
 5.3.4 - effective 22 October 2026 for accounts created on or after
 16 October 2026; 16 November 2026 for accounts created before 16 October 2026

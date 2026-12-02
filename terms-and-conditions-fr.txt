@@ -1,13 +1,9 @@
 CONDITIONS GÉNÉRALES DE GREENGO
 
-Version : 5.3.4
-Date d'entrée en vigueur : 22 octobre 2026 pour les comptes créés à partir du
-  16 octobre 2026 ; 16 novembre 2026 pour les comptes créés avant le
-  16 octobre 2026
-Annoncée le : 22 octobre 2026
-Version précédente : 5.3.3 (21 octobre 2026) pour les comptes créés à partir
-  du 16 octobre 2026 ; 5.2.1 (16 octobre 2026), qui continue de s'appliquer
-  aux comptes créés avant le 16 octobre 2026 jusqu'au 15 novembre 2026
+Version : 5.3.5
+Date d'entrée en vigueur : 1er décembre 2026 (tous les comptes)
+Annoncée le : 1er décembre 2026
+Version précédente : 5.3.4 (22 octobre 2026)
 
 ================================================================================
 1. À PROPOS DES PRÉSENTES CONDITIONS
@@ -1291,17 +1287,77 @@ présentes Conditions et au CLUF.
 - utiliser notre nom et notre logo sans autorisation ;
 - supprimer les mentions de droits d'auteur.
 
-21.4 Contenu contrefaisant
-- Si vous estimez qu'un Contenu sur GreenGo porte atteinte à vos droits
-  d'auteur ou à d'autres droits, signalez-le comme décrit à la section 18.1.
-- Les notifications américaines au titre du Digital Millennium Copyright Act
-  (DMCA) peuvent être envoyées à notre agent chargé des droits d'auteur à
-  copyright@greengochat.com. Une notification doit comporter votre
-  signature, l'œuvre que vous estimez contrefaite, l'emplacement du Contenu
-  contrefaisant sur GreenGo, vos coordonnées, une déclaration de bonne foi
-  ainsi qu'une déclaration, sous peine de parjure, attestant que la
-  notification est exacte et que vous êtes habilité à agir.
-- Si vous êtes un contrefacteur récidiviste, nous fermons votre compte.
+21.4 Réclamations relatives aux droits d'auteur (notification et retrait DMCA)
+a) Signalement. Si vous estimez qu'un Contenu sur GreenGo porte atteinte à vos
+   droits d'auteur ou à d'autres droits, vous pouvez le signaler comme décrit à
+   la section 18.1. Un compte GreenGo n'est pas nécessaire.
+b) Agent désigné. Notre agent pour les notifications au titre du Digital
+   Millennium Copyright Act américain (DMCA, 17 U.S.C. § 512) est :
+     Agent chargé des droits d'auteur - Universo Kardasha Ltda. (GreenGo)
+     Av. Dona Helena Pereira de Moraes, 290, Sao Paulo - SP, 05707-400, Brazil
+     E-mail: copyright@greengochat.com
+     Téléphone: +55 11 911142911
+   N'envoyez à cet agent que des notifications et contre-notifications relatives
+   aux droits d'auteur. Les autres demandes peuvent rester sans réponse.
+c) Contenu de la notification. Envoyez-la par écrit (un e-mail suffit) avec :
+   1. votre signature manuscrite ou électronique ;
+   2. l'œuvre protégée que vous estimez contrefaite (pour plusieurs œuvres, une
+      liste représentative) ;
+   3. le Contenu que vous estimez contrefaisant et son emplacement sur GreenGo,
+      avec suffisamment de détails pour que nous puissions le trouver (par
+      exemple un lien, le nom du profil ou une capture d'écran) ;
+   4. vos nom, adresse postale, numéro de téléphone et adresse e-mail ;
+   5. une déclaration selon laquelle vous estimez de bonne foi que l'utilisation
+      n'est autorisée ni par le titulaire des droits, ni par son représentant,
+      ni par la loi ;
+   6. une déclaration attestant que les informations de la notification sont
+      exactes et, sous peine de parjure, que vous êtes le titulaire des droits
+      ou êtes habilité à agir en son nom.
+   S'il manque certains de ces éléments, nous pouvons vous demander de compléter
+   la notification avant d'agir.
+d) Ce que nous faisons. Lorsque nous recevons une notification valide, nous
+   retirons rapidement le Contenu ou en bloquons l'accès, nous en informons
+   l'utilisateur qui l'a publié et lui envoyons une copie de la notification
+   (nous pouvons masquer votre adresse postale et votre numéro de téléphone)
+   ainsi qu'un exposé des motifs (section 18.3).
+e) Contre-notification. Si votre Contenu a été retiré et que vous estimez que
+   cela résulte d'une erreur ou d'une identification erronée, vous pouvez
+   envoyer une contre-notification au même agent avec :
+   1. votre signature manuscrite ou électronique ;
+   2. le Contenu retiré et l'emplacement où il se trouvait avant son retrait ;
+   3. une déclaration, sous peine de parjure, selon laquelle vous estimez de
+      bonne foi que le Contenu a été retiré par erreur ou à la suite d'une
+      identification erronée ;
+   4. vos nom, adresse et numéro de téléphone, ainsi qu'une déclaration selon
+      laquelle vous acceptez la compétence du tribunal fédéral de district des
+      États-Unis du district judiciaire de votre adresse ou, si votre adresse se
+      trouve hors des États-Unis, de tout district judiciaire dans lequel
+      GreenGo peut être trouvé, et que vous accepterez la signification des
+      actes de procédure de la part de la personne qui a envoyé la notification
+      ou de son représentant.
+   Nous transmettons une copie de la contre-notification à la personne qui a
+   envoyé la notification. Sauf si cette personne nous informe, dans un délai de
+   10 jours ouvrables, qu'elle a engagé une action en justice pour faire cesser
+   l'atteinte, nous rétablissons le Contenu entre 10 et 14 jours ouvrables après
+   réception de la contre-notification. Vous pouvez aussi faire appel
+   conformément à la section 18.4.
+f) Fausses déclarations. En vertu du droit américain (17 U.S.C. § 512(f)), toute
+   personne qui affirme sciemment et faussement qu'un Contenu est contrefaisant,
+   ou qu'il a été retiré par erreur, peut être condamnée à des
+   dommages-intérêts, y compris les frais et honoraires d'avocat.
+g) Contrefacteurs récidivistes. Nous fermons le compte de toute personne qui
+   porte atteinte de manière répétée aux droits d'auteur : un compte qui reçoit
+   3 notifications valides en 12 mois, non contestées avec succès par une
+   contre-notification, est fermé. Dans les cas graves, nous pouvons agir
+   immédiatement.
+h) Autres pays. Cette procédure ne limite pas les droits que vous confèrent
+   d'autres lois. Les notifications fondées sur le droit brésilien ou sur le
+   règlement européen sur les services numériques peuvent aussi être envoyées
+   comme décrit à la section 18.1 ou à copyright@greengochat.com.
+i) Contenu de GreenGo. Si vous estimez qu'un contenu publié par GreenGo lui-même
+   (par exemple des images de lieux dans l'application ou sur greengochat.com)
+   porte atteinte à vos droits, écrivez à la même adresse. Nous l'examinons et
+   le retirons si nous n'avons pas le droit de l'utiliser.
 
 ================================================================================
 22. AUTRES SERVICES ET LIENS
@@ -1474,6 +1530,15 @@ Droits d'auteur (DMCA) : copyright@greengochat.com
 ================================================================================
 HISTORIQUE DES VERSIONS
 ================================================================================
+
+5.3.5 - en vigueur le 1er décembre 2026 (annoncée le 1er décembre 2026)
+- Section 21.4 : politique complète de notification et de retrait pour les
+  droits d'auteur (DMCA) : agent désigné avec adresse postale, contenu de la
+  notification et de la contre-notification, ce que nous faisons, rétablissement
+  du Contenu après une contre-notification, fausses déclarations, contrefacteurs
+  récidivistes (3 notifications valides en 12 mois), notifications au titre
+  d'autres lois et réclamations concernant le contenu de GreenGo. Simple
+  clarification : aucune nouvelle obligation pour qui publie son propre Contenu.
 
 5.3.4 - en vigueur le 22 octobre 2026 pour les comptes créés à partir du
 16 octobre 2026 ; le 16 novembre 2026 pour les comptes créés avant le

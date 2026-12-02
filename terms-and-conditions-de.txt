@@ -1,13 +1,9 @@
 ALLGEMEINE GESCHÄFTSBEDINGUNGEN VON GREENGO
 
-Version: 5.3.4
-Gültig ab: 22. Oktober 2026 für Konten, die ab dem 16. Oktober 2026 erstellt
-  werden; 16. November 2026 für Konten, die vor dem 16. Oktober 2026 erstellt
-  wurden
-Angekündigt am: 22. Oktober 2026
-Vorherige Version: 5.3.3 (21. Oktober 2026) für Konten, die ab dem
-  16. Oktober 2026 erstellt werden; 5.2.1 (16. Oktober 2026), die für vor dem
-  16. Oktober 2026 erstellte Konten bis zum 15. November 2026 weiter gilt
+Version: 5.3.5
+Gültig ab: 1. Dezember 2026 (alle Konten)
+Angekündigt am: 1. Dezember 2026
+Vorherige Version: 5.3.4 (22. Oktober 2026)
 
 ================================================================================
 1. ÜBER DIESE BEDINGUNGEN
@@ -1257,17 +1253,76 @@ EULA nutzen.
 - unseren Namen und unser Logo ohne Erlaubnis verwenden;
 - Urheberrechtshinweise entfernen.
 
-21.4 Rechtsverletzende Inhalte
-- Wenn du der Meinung bist, dass Inhalte auf GreenGo dein Urheberrecht oder
-  andere Rechte verletzen, melde sie wie in Abschnitt 18.1 beschrieben.
-- Mitteilungen nach dem US Digital Millennium Copyright Act (DMCA) können an
-  unseren Urheberrechtsbeauftragten unter copyright@greengochat.com gesendet
-  werden. Eine Mitteilung muss enthalten: deine Unterschrift, das Werk, dessen
-  Verletzung du geltend machst, wo sich die rechtsverletzenden Inhalte auf
-  GreenGo befinden, deine Kontaktdaten, eine Erklärung deiner gutgläubigen
-  Überzeugung und eine Erklärung unter Strafandrohung für Meineid, dass die
-  Mitteilung zutreffend ist und du zum Handeln berechtigt bist.
-- Wenn du wiederholt Rechte verletzt, schließen wir dein Konto.
+21.4 Urheberrechtsbeschwerden (DMCA-Meldung und -Entfernung)
+a) Meldung. Wenn du der Meinung bist, dass Inhalte auf GreenGo dein Urheberrecht
+   oder andere Rechte verletzen, kannst du sie wie in Abschnitt 18.1 beschrieben
+   melden. Ein GreenGo-Konto ist dafür nicht nötig.
+b) Benannter Vertreter. Unser Vertreter für Mitteilungen nach dem US Digital
+   Millennium Copyright Act (DMCA, 17 U.S.C. § 512) ist:
+     Urheberrechtsbeauftragter - Universo Kardasha Ltda. (GreenGo)
+     Av. Dona Helena Pereira de Moraes, 290, Sao Paulo - SP, 05707-400, Brazil
+     E-Mail: copyright@greengochat.com
+     Telefon: +55 11 911142911
+   Sende an diesen Vertreter nur Urheberrechtsmitteilungen und
+   Gegendarstellungen. Andere Anfragen bleiben möglicherweise unbeantwortet.
+c) Inhalt der Mitteilung. Sende sie schriftlich (E-Mail genügt) mit:
+   1. deiner handschriftlichen oder elektronischen Unterschrift;
+   2. dem geschützten Werk, dessen Verletzung du geltend machst (bei mehreren
+      Werken einer repräsentativen Liste);
+   3. den Inhalten, die du für rechtsverletzend hältst, und wo sie sich auf
+      GreenGo befinden, so genau, dass wir sie finden können (zum Beispiel ein
+      Link, der Profilname oder ein Screenshot);
+   4. deinem Namen, deiner Postanschrift, Telefonnummer und E-Mail-Adresse;
+   5. einer Erklärung, dass du in gutem Glauben davon ausgehst, dass die Nutzung
+      weder vom Rechteinhaber noch von seinem Vertreter noch durch das Gesetz
+      erlaubt ist;
+   6. einer Erklärung, dass die Angaben in der Mitteilung zutreffen und, unter
+      Strafandrohung für Meineid, dass du der Rechteinhaber oder berechtigt
+      bist, in seinem Namen zu handeln.
+   Fehlen einige dieser Angaben, können wir dich bitten, die Mitteilung zu
+   vervollständigen, bevor wir handeln.
+d) Was wir tun. Wenn wir eine gültige Mitteilung erhalten, entfernen wir die
+   Inhalte umgehend oder sperren den Zugang zu ihnen, informieren den Nutzer,
+   der sie veröffentlicht hat, und senden ihm eine Kopie der Mitteilung (deine
+   Postanschrift und Telefonnummer können wir ausblenden) sowie eine Begründung
+   (Abschnitt 18.3).
+e) Gegendarstellung. Wenn deine Inhalte entfernt wurden und du glaubst, dass
+   dies auf einem Fehler oder einer Verwechslung beruht, kannst du an denselben
+   Vertreter eine Gegendarstellung senden mit:
+   1. deiner handschriftlichen oder elektronischen Unterschrift;
+   2. den entfernten Inhalten und wo sie sich vor der Entfernung befanden;
+   3. einer Erklärung unter Strafandrohung für Meineid, dass du in gutem Glauben
+      davon ausgehst, dass die Inhalte aufgrund eines Fehlers oder einer
+      Verwechslung entfernt wurden;
+   4. deinem Namen, deiner Anschrift und Telefonnummer sowie einer Erklärung,
+      dass du die Zuständigkeit des US-Bundesbezirksgerichts für den
+      Gerichtsbezirk deiner Anschrift anerkennst oder, wenn deine Anschrift
+      außerhalb der Vereinigten Staaten liegt, jedes Gerichtsbezirks, in dem
+      GreenGo angetroffen werden kann, und dass du Zustellungen der Person, die
+      die Mitteilung gesendet hat, oder ihres Vertreters annimmst.
+   Wir senden eine Kopie der Gegendarstellung an die Person, die die Mitteilung
+   gesendet hat. Sofern diese Person uns nicht innerhalb von 10 Werktagen
+   mitteilt, dass sie Klage erhoben hat, um die Verletzung zu unterbinden,
+   stellen wir die Inhalte 10 bis 14 Werktage nach Eingang der Gegendarstellung
+   wieder her. Du kannst auch nach Abschnitt 18.4 Beschwerde einlegen.
+f) Falsche Angaben. Nach US-Recht (17 U.S.C. § 512(f)) kann jeder, der
+   wissentlich falsch behauptet, dass Inhalte rechtsverletzend sind oder
+   irrtümlich entfernt wurden, zu Schadensersatz einschließlich Kosten und
+   Anwaltsgebühren verpflichtet sein.
+g) Wiederholte Rechtsverletzer. Wir schließen das Konto von Personen, die
+   wiederholt Urheberrechte verletzen: Ein Konto, das innerhalb von 12 Monaten 3
+   gültige Urheberrechtsmitteilungen erhält, die nicht erfolgreich durch
+   Gegendarstellung angefochten wurden, wird geschlossen. In schweren Fällen
+   können wir sofort handeln.
+h) Andere Länder. Dieses Verfahren schränkt deine Rechte nach anderen Gesetzen
+   nicht ein. Mitteilungen nach brasilianischem Recht oder nach dem Gesetz über
+   digitale Dienste der EU können ebenfalls wie in Abschnitt 18.1 beschrieben
+   oder an copyright@greengochat.com gesendet werden.
+i) Inhalte von GreenGo selbst. Wenn du der Meinung bist, dass von GreenGo selbst
+   veröffentlichte Inhalte (zum Beispiel Bilder von Orten in der App oder auf
+   greengochat.com) deine Rechte verletzen, schreibe an dieselbe Adresse. Wir
+   prüfen den Fall und entfernen die Inhalte, wenn wir kein Recht haben, sie zu
+   nutzen.
 
 ================================================================================
 22. ANDERE DIENSTE UND LINKS
@@ -1436,6 +1491,15 @@ Urheberrecht (DMCA): copyright@greengochat.com
 ================================================================================
 VERSIONSVERLAUF
 ================================================================================
+
+5.3.5 - gültig ab 1. Dezember 2026 (angekündigt am 1. Dezember 2026)
+- Abschnitt 21.4: vollständiges Verfahren für Urheberrechtsmeldungen und
+  -entfernungen (DMCA): benannter Vertreter mit Postanschrift, Inhalt von
+  Mitteilung und Gegendarstellung, was wir tun, Wiederherstellung der Inhalte
+  nach einer Gegendarstellung, falsche Angaben, wiederholte Rechtsverletzer (3
+  gültige Mitteilungen in 12 Monaten), Mitteilungen nach anderen Gesetzen und
+  Beschwerden über Inhalte von GreenGo selbst. Nur Klarstellung: keine neuen
+  Pflichten für Nutzer, die eigene Inhalte veröffentlichen.
 
 5.3.4 - gültig ab 22. Oktober 2026 für Konten, die ab dem 16. Oktober 2026
 erstellt werden; ab 16. November 2026 für vor dem 16. Oktober 2026 erstellte

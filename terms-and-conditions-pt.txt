@@ -1,14 +1,9 @@
 TERMOS E CONDIÇÕES DO GREENGO
 
-Versão: 5.3.4
-Data de entrada em vigor: 22 de outubro de 2026 para as contas criadas a partir
-  de 16 de outubro de 2026; 16 de novembro de 2026 para as contas criadas
-  antes de 16 de outubro de 2026
-Anunciada em: 22 de outubro de 2026
-Versão anterior: 5.3.3 (21 de outubro de 2026) para as contas criadas a partir
-  de 16 de outubro de 2026; 5.2.1 (16 de outubro de 2026), que continua a
-  aplicar-se às contas criadas antes de 16 de outubro de 2026 até 15 de
-  novembro de 2026
+Versão: 5.3.5
+Data de entrada em vigor: 1 de dezembro de 2026 (todas as contas)
+Anunciada em: 1 de dezembro de 2026
+Versão anterior: 5.3.4 (22 de outubro de 2026)
 
 ================================================================================
 1. SOBRE ESTES TERMOS
@@ -1219,17 +1214,71 @@ de uma Conta de empresa) de acordo com estes Termos e com o EULA.
 - utilizar o nosso nome e logótipo sem autorização;
 - remover avisos de direitos de autor.
 
-21.4 Conteúdo infrator
-- Se considerar que um Conteúdo no GreenGo infringe os seus direitos de autor
-  ou outros direitos, denuncie-o conforme descrito na secção 18.1.
-- As notificações nos EUA ao abrigo do Digital Millennium Copyright Act (DMCA)
-  podem ser enviadas ao nosso agente para direitos de autor através de
-  copyright@greengochat.com. A notificação deve incluir a sua assinatura, a
-  obra que alega estar a ser infringida, o local do GreenGo onde se encontra o
-  Conteúdo infrator, os seus dados de contacto, uma declaração de boa-fé e uma
-  declaração, sob pena de perjúrio, de que a notificação é exata e de que está
-  autorizado a atuar.
-- Se for um infrator reincidente, encerramos a sua conta.
+21.4 Reclamações de direitos de autor (notificação e remoção DMCA)
+a) Denúncia. Se considerar que um Conteúdo no GreenGo infringe os seus direitos
+   de autor ou outros direitos, pode denunciá-lo conforme descrito na secção
+   18.1. Não precisa de ter conta no GreenGo.
+b) Agente designado. O nosso agente para notificações ao abrigo do Digital
+   Millennium Copyright Act dos EUA (DMCA, 17 U.S.C. § 512) é:
+     Agente para Direitos de Autor - Universo Kardasha Ltda. (GreenGo)
+     Av. Dona Helena Pereira de Moraes, 290, Sao Paulo - SP, 05707-400, Brazil
+     Email: copyright@greengochat.com
+     Telefone: +55 11 911142911
+   Envie a este agente apenas notificações e contranotificações de direitos de
+   autor. Outros pedidos podem ficar sem resposta.
+c) O que a notificação deve conter. Envie-a por escrito (o email é suficiente)
+   com:
+   1. a sua assinatura física ou eletrónica;
+   2. a obra protegida que alega estar a ser infringida (no caso de várias
+      obras, uma lista representativa);
+   3. o Conteúdo que alega ser infrator e o local do GreenGo onde se encontra,
+      com detalhe suficiente para o podermos encontrar (por exemplo uma ligação,
+      o nome do perfil ou uma captura de ecrã);
+   4. o seu nome, morada, telefone e email;
+   5. uma declaração de que acredita de boa-fé que a utilização não está
+      autorizada pelo titular dos direitos, pelo seu representante ou pela lei;
+   6. uma declaração de que as informações da notificação são exatas e, sob pena
+      de perjúrio, de que é o titular dos direitos ou está autorizado a atuar em
+      seu nome.
+   Se faltar algum destes elementos, podemos pedir-lhe que complete a
+   notificação antes de atuarmos.
+d) O que fazemos. Quando recebemos uma notificação válida, removemos prontamente
+   o Conteúdo ou bloqueamos o acesso ao mesmo, informamos o utilizador que o
+   publicou e enviamos-lhe uma cópia da notificação (podemos ocultar a sua
+   morada e telefone) e uma exposição de motivos (secção 18.3).
+e) Contranotificação. Se o seu Conteúdo foi removido e considera que isso
+   aconteceu por erro ou identificação incorreta, pode enviar uma
+   contranotificação ao mesmo agente com:
+   1. a sua assinatura física ou eletrónica;
+   2. o Conteúdo que foi removido e o local onde se encontrava antes da remoção;
+   3. uma declaração, sob pena de perjúrio, de que acredita de boa-fé que o
+      Conteúdo foi removido por erro ou identificação incorreta;
+   4. o seu nome, morada e telefone, e uma declaração de que aceita a jurisdição
+      do Tribunal Federal Distrital dos EUA do distrito judicial da sua morada
+      ou, se a sua morada for fora dos Estados Unidos, de qualquer distrito
+      judicial em que o GreenGo possa ser encontrado, e de que aceitará a
+      citação feita por quem enviou a notificação ou pelo seu representante.
+   Enviamos uma cópia da contranotificação a quem enviou a notificação. Salvo se
+   essa pessoa nos informar, no prazo de 10 dias úteis, de que intentou uma ação
+   judicial para impedir a infração, repomos o Conteúdo entre 10 e 14 dias úteis
+   após recebermos a contranotificação. Também pode recorrer nos termos da
+   secção 18.4.
+f) Alegações falsas. Nos termos da lei dos EUA (17 U.S.C. § 512(f)), quem alegar
+   falsamente, com conhecimento, que um Conteúdo é infrator ou que foi removido
+   por erro pode ter de pagar uma indemnização, incluindo custas e honorários de
+   advogados.
+g) Infratores reincidentes. Encerramos a conta de quem infringe repetidamente
+   direitos de autor: a conta que receba 3 notificações válidas de direitos de
+   autor em 12 meses, não contestadas com êxito por contranotificação, é
+   encerrada. Em casos graves, podemos atuar de imediato.
+h) Outros países. Este procedimento não limita os direitos que lhe são
+   conferidos por outras leis. As notificações ao abrigo da lei brasileira ou do
+   Regulamento dos Serviços Digitais da UE também podem ser enviadas conforme a
+   secção 18.1 ou para copyright@greengochat.com.
+i) Conteúdo do próprio GreenGo. Se considerar que um conteúdo publicado pelo
+   próprio GreenGo (por exemplo imagens de locais na app ou em greengochat.com)
+   infringe os seus direitos, escreva para o mesmo endereço. Analisamos o caso e
+   removemos o conteúdo se não tivermos o direito de o utilizar.
 
 ================================================================================
 22. OUTROS SERVIÇOS E LIGAÇÕES
@@ -1389,6 +1438,16 @@ Direitos de autor (DMCA): copyright@greengochat.com
 ================================================================================
 HISTÓRICO DE VERSÕES
 ================================================================================
+
+5.3.5 - em vigor a partir de 1 de dezembro de 2026 (anunciada a 1 de dezembro de
+2026)
+- Secção 21.4: política completa de notificação e remoção por direitos de autor
+  (DMCA): agente designado com morada, o que a notificação e a contranotificação
+  devem conter, o que fazemos, reposição do Conteúdo após a contranotificação,
+  alegações falsas, infratores reincidentes (3 notificações válidas em 12
+  meses), notificações ao abrigo de outras leis e reclamações sobre conteúdo do
+  próprio GreenGo. Apenas esclarecimento: nenhuma nova obrigação para quem
+  publica o seu próprio Conteúdo.
 
 5.3.4 - em vigor a partir de 22 de outubro de 2026 para as contas criadas a
 partir de 16 de outubro de 2026; a partir de 16 de novembro de 2026 para as
